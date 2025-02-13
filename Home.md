@@ -8,6 +8,6 @@ Here will be a list of new and old content with software documentation and exerc
   - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/XML-exercises)
 - JSON / API
   - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/JSON)
-- APIs / REST APIs
+- RESTful APIs
   - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/REST-APIs)
 
