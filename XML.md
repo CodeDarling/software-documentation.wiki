@@ -1,5 +1,3 @@
-[< Back to main menu](https://github.com/CodeDarling/MyPortfolio/wiki)
-
 # XML: eXtensible Markup Language 
 
 XML was originally designed to store and transport data as of and in itself via `<tags>`
