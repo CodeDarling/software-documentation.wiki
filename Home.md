@@ -5,9 +5,9 @@ Here will be a list of new and old content with software documentation and exerc
 **TABLE OF CONTENTS**
 
 - [XML](https://github.com/CodeDarling/software-documentation/wiki/XML)
-  - Exercises
+  - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/XML-exercises)
 - JSON
-  - Exercises
+  - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/JSON)
 - APIs / REST APIs
-  - Exercises
+  - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/REST-APIs)
 
