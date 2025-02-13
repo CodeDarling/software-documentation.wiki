@@ -1,10 +1,10 @@
 # Software documentation
 
-Here will be a list of new and old content regarding software documenation education and exercises
+Here will be a list of new and old content with software documentation and exercises
 
-Table of contents
+**TABLE OF CONTENTS**
 
-- XML
+- [XML](https://github.com/CodeDarling/software-documentation/wiki/XML)
   - Exercises
 - JSON
   - Exercises
