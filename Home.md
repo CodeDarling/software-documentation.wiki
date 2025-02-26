@@ -3,12 +3,16 @@
 
 Here will be a list of new and old content with software documentation and exercises
 
-**TABLE OF CONTENTS**
+![xml banner](https://github.com/CodeDarling/software-documentation/blob/4530173216069e293aa1e239e08f9e4a9c704d45/XML.png)
 
 - [XML / API ](https://github.com/CodeDarling/software-documentation/wiki/XML)
   - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/XML-exercises)
+
+![JSON banner](https://github.com/CodeDarling/software-documentation/blob/4530173216069e293aa1e239e08f9e4a9c704d45/JSON.png)
 - JSON / API
   - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/JSON)
+
+![REST banner](https://github.com/CodeDarling/software-documentation/blob/4530173216069e293aa1e239e08f9e4a9c704d45/REST.png)
 - RESTful APIs
   - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/REST-APIs)
 
