@@ -1,6 +1,7 @@
-_This exercise was created using ChatGPT. It can contain minor flaws._
+![REST API](https://github.com/CodeDarling/software-documentation/blob/4530173216069e293aa1e239e08f9e4a9c704d45/REST.png)
 
-## **Description:**
+
+## **Description**
 InvoiceFlow is a B2B SaaS platform that helps businesses manage and track invoices, payments, and client transactions. It allows companies to retrieve invoice records, filter them based on various parameters, and access financial insights through an API.
 
 
@@ -87,4 +88,6 @@ _GET /api/v1/invoices?customer_id=12345&status=paid&start_date=2024-01-01&end_da
 "total_records": 200,
 }
 }
+```
 
+_This exercise was created using ChatGPT. It can contain minor flaws._
