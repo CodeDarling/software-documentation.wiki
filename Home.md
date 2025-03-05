@@ -2,8 +2,7 @@
 # Software documentation
 
 I began learning software documentation in 2024 for JSON, XML and RESTful APIs using Udemy. Some of the exercises on this page are from these courses, while others have been designed by using ChatGPT (thus, there is a possibility of minor errors in the assignments). 
-\
-\
+
 
 
 
