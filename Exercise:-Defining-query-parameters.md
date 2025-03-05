@@ -1,6 +1,6 @@
-**Description:**
-\
+## **Description:**
 InvoiceFlow is a B2B SaaS platform that helps businesses manage and track invoices, payments, and client transactions. It allows companies to retrieve invoice records, filter them based on various parameters, and access financial insights through an API.
+
 
 **API Endpoint: Retrieve Invoices**
 - **HTTP Method:** GET
@@ -14,12 +14,12 @@ InvoiceFlow is a B2B SaaS platform that helps businesses manage and track invoic
 A company using InvoiceFlow wants to retrieve all paid invoices from January 2024, related to a specific customer ID, and limit the results to 25 invoices per page, sorted by due date in ascending order. 
 \
 \
-**_The request might look like this:_**
+**The request might look like this:**
 \
-GET /api/v1/invoices?customer_id=12345&status=paid&start_date=2024-01-01&end_date=2024-01-31&limit=25&sort_by=due_date&sort_order=asc
+_GET /api/v1/invoices?customer_id=12345&status=paid&start_date=2024-01-01&end_date=2024-01-31&limit=25&sort_by=due_date&sort_order=asc_
 
-Expected API Response (JSON Example):
-`{
+#### Expected API Response (JSON Example):
+```{
   "invoices": [
     {
       "invoice_id": "INV-1001",
@@ -47,4 +47,24 @@ Expected API Response (JSON Example):
     "total_records": 30
   }
 }
-`
+```
+#### Documenting the parameters
+
+|Parameter name |Type|Description|Required|Default value|Format/Allowed format|
+| - | - | - | - | - | - |
+|invoice_id|string|The id of the invoice written as letters and 4 digits|No|-|Format: "INV-1234"|
+|customer_id|integer|The id of the customer (5 digits)|No|-|Allowed format: 5 digits / "12345"|
+|invoice_date|date|Date of the invoice|No|-|Allowed format: YYYY-MM-DD|
+|due_date|date|The date the invoice is due|No|-|Allowed format: YYYY-MM-DD|
+|status|string|Payment status of the invoice|No|-|Valid formats: Paid, Unpaid|
+|amount|integer|The invoice amount|No|-|Amount with two decimals|
+|currency|string|The currency of the invoice|No|-|Valid format: USD|
+
+#### Pagination parameters
+|Parameter|Type|Description|Required|Default Value|Allowed formats / Values|
+| - | - | - | - | - | - |
+|current_page|integer|The page number to retrieve|Optional|1|Postive integer|
+|limit|integer|Number of records per page|Optional|50|Range: 1-100|
+|sort_by|string|Defines sorting criteria|Optional|invoice_date|Allowed values: invoice_date, due_date, amount|
+|sort_order|string|Sorting order of results|Optional|desc|Allowed formats: asc, desc|
+
