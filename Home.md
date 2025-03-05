@@ -4,7 +4,7 @@
 I began working on software documentation during 2024 and 2025 in primarily JSON and XML API documentation on the Udemy platform. Some of the exercises on this page are from these courses, while others have been designed by using ChatGPT (thus, there is a possibility of minor errors in the assignments). 
 \
 \
-**For more information about my professional (software) training, see text below.**
+**For more information about my technical career, see the text below.**
 
 
 
