@@ -56,8 +56,8 @@ _GET /api/v1/invoices?customer_id=12345&status=paid&start_date=2024-01-01&end_da
 
 |Parameter name |Type|Description|Required|Default value|Format/Allowed format|
 | - | - | - | - | - | - |
-|invoice_id|string|The id of the invoice written as letters and 4 digits|No|-|Format: "INV-1234"|
-|customer_id|integer|The id of the customer (5 digits)|No|-|Allowed format: 5 digits / "12345"|
+|invoice_id|string|The id of the invoice written as letters and 4 digits|No|-|Format "INV-xxxx". Example: "INV-1234"|
+|customer_id|integer|The id of the customer (5 digits)|No|-|Allowed format: 5 digits. Example: "12345"|
 |invoice_date|date|Date of the invoice|No|-|Allowed format: YYYY-MM-DD|
 |due_date|date|The date the invoice is due|No|-|Allowed format: YYYY-MM-DD|
 |status|string|Payment status of the invoice|No|-|Valid formats: Paid, Unpaid|
