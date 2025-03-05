@@ -1,1 +1,1 @@
-[Check my Technical Writing Page](https://github.com/CodeDarling/MyPortfolio/wiki)
+[Check my Technical Writing Page](https://github.com/CodeDarling/MyPortfolio/wiki) | My LinkedIn Profile
