@@ -19,9 +19,9 @@ I began working on software documentation during 2024 and 2025 in primarily JSON
 
 ![REST banner](https://github.com/CodeDarling/software-documentation/blob/4530173216069e293aa1e239e08f9e4a9c704d45/REST.png)
 - RESTful APIs
-  - [Exercise: Bugtopia & Photo Sharing Software: Query Parameters & Headers ](https://github.com/CodeDarling/software-documentation/wiki/REST-APIs)
-  - [Exercise ChatGPT: InvoiceFlow (Query parameters & pagination)](https://github.com/CodeDarling/software-documentation/wiki/REST-APIs-Exercise:-InvoiceFlow)
-  - Exercise ChatGPT: Purpose description and example requests for FleetSync
+  - [Exercise: Bugtopia & Photo Sharing Software (Query Parameters & Headers)](https://github.com/CodeDarling/software-documentation/wiki/REST-APIs:-Bugtopia-&-Photo-Sharing)
+  - [Exercise ChatGPT: InvoiceFlow (Query parameters & Pagination)](https://github.com/CodeDarling/software-documentation/wiki/REST-APIs-Exercise:-InvoiceFlow)
+  - Exercise ChatGPT: Example requests for FleetSync
 
 
 
