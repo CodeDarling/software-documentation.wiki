@@ -10,7 +10,7 @@ I began working on software documentation during 2024 and 2025 in primarily JSON
 
 ![xml banner](https://github.com/CodeDarling/software-documentation/blob/4530173216069e293aa1e239e08f9e4a9c704d45/XML.png)
 
-- [XML / API ](https://github.com/CodeDarling/software-documentation/wiki/XML)
+- [XML / API - general information ](https://github.com/CodeDarling/software-documentation/wiki/XML)
   - [Exercises](https://github.com/CodeDarling/software-documentation/wiki/XML-exercises)
 
 ![JSON banner](https://github.com/CodeDarling/software-documentation/blob/4530173216069e293aa1e239e08f9e4a9c704d45/JSON.png)
