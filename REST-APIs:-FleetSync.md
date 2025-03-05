@@ -44,7 +44,7 @@ First attempt:
 }
 }
 ```
-Second attempt: Expanded JSON (with input from ChatGPT)
+Second attempt: Expanded JSON 
 
 ```
 {
