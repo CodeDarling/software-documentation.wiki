@@ -1,3 +1,4 @@
+![xml ](https://github.com/CodeDarling/software-documentation/blob/4530173216069e293aa1e239e08f9e4a9c704d45/XML.png)
 # XML: eXtensible Markup Language 
 
 XML was originally designed to store and transport data as of and in itself via `<tags>`
