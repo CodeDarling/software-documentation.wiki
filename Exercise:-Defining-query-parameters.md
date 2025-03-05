@@ -1,3 +1,5 @@
+_This exercise was created using ChatGPT. It can contain minor flaws._
+
 ## **Description:**
 InvoiceFlow is a B2B SaaS platform that helps businesses manage and track invoices, payments, and client transactions. It allows companies to retrieve invoice records, filter them based on various parameters, and access financial insights through an API.
 
@@ -18,8 +20,9 @@ A company using InvoiceFlow wants to retrieve all paid invoices from January 202
 \
 _GET /api/v1/invoices?customer_id=12345&status=paid&start_date=2024-01-01&end_date=2024-01-31&limit=25&sort_by=due_date&sort_order=asc_
 
-#### Expected API Response (JSON Example):
-```{
+#### Expected API Response (MY ANSWER IN JSON)
+```
+{
   "invoices": [
     {
       "invoice_id": "INV-1001",
@@ -48,7 +51,7 @@ _GET /api/v1/invoices?customer_id=12345&status=paid&start_date=2024-01-01&end_da
   }
 }
 ```
-#### Documenting the parameters
+#### Query parameters (MY ANSWER)
 
 |Parameter name |Type|Description|Required|Default value|Format/Allowed format|
 | - | - | - | - | - | - |
@@ -60,11 +63,28 @@ _GET /api/v1/invoices?customer_id=12345&status=paid&start_date=2024-01-01&end_da
 |amount|integer|The invoice amount|No|-|Amount with two decimals|
 |currency|string|The currency of the invoice|No|-|Valid format: USD|
 
-#### Pagination parameters
+#### Pagination parameters (MY ANSWER)
 |Parameter|Type|Description|Required|Default Value|Allowed formats / Values|
 | - | - | - | - | - | - |
 |current_page|integer|The page number to retrieve|Optional|1|Postive integer|
 |limit|integer|Number of records per page|Optional|50|Range: 1-100|
 |sort_by|string|Defines sorting criteria|Optional|invoice_date|Allowed values: invoice_date, due_date, amount|
 |sort_order|string|Sorting order of results|Optional|desc|Allowed formats: asc, desc|
+
+### Example flow: (MY ANSWER)
+
+**Request:** Client sends a request to the API with parameters such as page=2, limit=50 and sort_by="invoice_date"
+\
+**Response:** API returns a response which includes requested data along with pagination meta data, such as:
+
+``` 
+{
+"invoices": [ ... ],  
+"pagination": {  
+"current_page": 2,  
+"total_pages": 4,  
+"records_per_page": 50,  
+"total_records": 200,
+}
+}
 
