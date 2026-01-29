@@ -1,7 +1,7 @@
 ![banner](https://github.com/CodeDarling/software-documentation/blob/990880855351fe919880769cea94b86e17147a86/CodeDarling%20header%20banner.png)
 # Software documentation
 
-I began learning software documentation in 2024 for JSON, XML and RESTful APIs using Udemy. Some of the exercises on this page are from these courses, while others have been designed by using ChatGPT (thus, there is a possibility of minor errors in the assignments). 
+I began learning software documentation in 2024 for JSON, XML and RESTful APIs using Udemy. The following examples is checked by people in the business and validated by real human beings in the software development business.
 
 
 
