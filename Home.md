@@ -1,7 +1,7 @@
 ![banner](https://github.com/CodeDarling/software-documentation/blob/990880855351fe919880769cea94b86e17147a86/CodeDarling%20header%20banner.png)
 # Software documentation
 
-I began learning software documentation in 2024 for JSON, XML and REST APIs. The following examples is checked by people in the business and validated by real human beings in the software development business.
+I began learning software documentation in 2024 for JSON, XML and REST APIs. The content on this page have been validated by people in the software development business, and are thus approved by real human beings ;-)
 
 
 
